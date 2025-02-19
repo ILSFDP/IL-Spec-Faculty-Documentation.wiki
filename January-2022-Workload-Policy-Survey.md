@@ -1,5 +1,7 @@
 ## Background
 
+Dave Dubin prepared this report.
+
 NTFC's [second contract](https://www.local6546.org/wp-content/uploads/2019/08/NTFC_Contract_2019_2024_signed.pdf) includes a side letter agreement on duty
 percentages and course loads (page 22). The University agreed that,
 within two years following the full execution of that collective
