@@ -1,4 +1,3 @@
-## School of Social Work
 
 ### Bylaws Document
 
