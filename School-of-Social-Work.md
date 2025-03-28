@@ -2,8 +2,10 @@
 ### Bylaws Document
 
 - Most Recent Survey Date: 03/28/2025
+- Survey Type: NTFC
 - Source Type: Campus cloud file system
 - Policy Location: https://uofi.app.box.com/s/3xnaxk5ur2fc0erpyhck2nm75wbq3pzf/file/951820620718
+- Accessibility: University of Illinois login required.
 - Policy Description: Unit Bylaws
 - Policy Date: 04/01/2022
 
